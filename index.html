@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neville Kamana Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+:root {
+  --primary-color: #5c6370;
+  --secondary-color: #e0e2e6;
+  --background-color: #f8f9fa;
+  --text-primary: #212529;
+  --text-secondary: #6c757d;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-primary);
+}
+nav a.active {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+#backToTop {
+  display: none;
+}
+</style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+<!-- Header / Navigation -->
+<header class="sticky top-0 bg-white shadow z-50">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+    <h1 class="text-xl font-bold">Neville Kamana</h1>
+    <nav class="space-x-6 hidden md:flex" id="navbar">
+      <a href="#hero" class="text-sm font-medium text-[var(--text-secondary)]">Home</a>
+      <a href="#about" class="text-sm font-medium text-[var(--text-secondary)]">About</a>
+      <a href="#skills" class="text-sm font-medium text-[var(--text-secondary)]">Skills</a>
+      <a href="#projects" class="text-sm font-medium text-[var(--text-secondary)]">Projects</a>
+      <a href="#contact" class="text-sm font-medium text-[var(--text-secondary)]">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section id="hero" class="relative flex items-center justify-center h-screen bg-cover bg-center" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuBkOus2gUcV8ce_QfL_BWjmfu50yYg6ScPyL1uVqZEfzXqAr4dz6yvqy4mCtDhaX5GSlnW8hevbFAsd6I05ZuZr3ZixPwqTpLZTMJ-xrxE_ViRKkYIiwukxhEngyH-_Qvtsoau1jWHVcI_al9iPddpo1kl2iXR73EfdG-NR21RtjjH7776zasBV1TGUCtnDrYiku-4SocRRaIFa5xckEeKCNSTCRINMc3f_0yM-qeviD5_kQIEFCfiGdgwYh26tKaaD4w1XfgKMuZ8');">
+  <div class="text-center text-white px-4">
+    <h1 class="text-5xl md:text-6xl font-black mb-4">Hi, I'm Neville Kamana</h1>
+    <p class="max-w-2xl mx-auto text-lg mb-8">A passionate web developer specializing in creating dynamic and responsive web applications.</p>
+    <a href="#projects" class="bg-[var(--primary-color)] px-6 py-3 rounded-md font-bold hover:bg-gray-700 transition-colors">View Projects</a>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="max-w-7xl mx-auto px-6 py-20">
+  <h2 class="text-3xl font-semibold mb-6">About Me</h2>
+  <p class="text-[var(--text-secondary)] leading-relaxed">I'm a web developer with a strong foundation in front-end technologies and a growing interest in back-end development. I aim to build intuitive and efficient web solutions that meet user needs and exceed expectations. I'm always eager to learn new technologies and collaborate on exciting projects.</p>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="max-w-7xl mx-auto px-6 py-20 bg-white rounded-lg shadow border border-[var(--secondary-color)] mb-20">
+  <h2 class="text-3xl font-semibold mb-6">Skills</h2>
+  <div class="flex flex-wrap gap-4">
+    <span class="px-4 py-2 rounded-md bg-[var(--secondary-color)] text-[var(--text-primary)]">HTML</span>
+    <span class="px-4 py-2 rounded-md bg-[var(--secondary-color)] text-[var(--text-primary)]">CSS</span>
+    <span class="px-4 py-2 rounded-md bg-[var(--secondary-color)] text-[var(--text-primary)]">JavaScript</span>
+    <span class="px-4 py-2 rounded-md bg-[var(--secondary-color)] text-[var(--text-primary)]">React</span>
+    <span class="px-4 py-2 rounded-md bg-[var(--secondary-color)] text-[var(--text-primary)]">Node.js</span>
+    <span class="px-4 py-2 rounded-md bg-[var(--secondary-color)] text-[var(--text-primary)]">Express.js</span>
+    <span class="px-4 py-2 rounded-md bg-[var(--secondary-color)] text-[var(--text-primary)]">MongoDB</span>
+    <span class="px-4 py-2 rounded-md bg-[var(--secondary-color)] text-[var(--text-primary)]">Git</span>
+    <span class="px-4 py-2 rounded-md bg-[var(--secondary-color)] text-[var(--text-primary)]">Responsive Design</span>
+    <span class="px-4 py-2 rounded-md bg-[var(--secondary-color)] text-[var(--text-primary)]">UI/UX Principles</span>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="max-w-7xl mx-auto px-6 py-20">
+  <h2 class="text-3xl font-semibold mb-6">Projects</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="bg-white p-6 rounded-lg shadow border border-[var(--secondary-color)]">
+      <h3 class="text-lg font-bold mb-2">Project 1</h3>
+      <p class="text-[var(--text-secondary)]">Description of project 1.</p>
+    </div>
+    <div class="bg-white p-6 rounded-lg shadow border border-[var(--secondary-color)]">
+      <h3 class="text-lg font-bold mb-2">Project 2</h3>
+      <p class="text-[var(--text-secondary)]">Description of project 2.</p>
+    </div>
+    <div class="bg-white p-6 rounded-lg shadow border border-[var(--secondary-color)]">
+      <h3 class="text-lg font-bold mb-2">Project 3</h3>
+      <p class="text-[var(--text-secondary)]">Description of project 3.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="max-w-3xl mx-auto px-6 py-20">
+  <h2 class="text-3xl font-semibold mb-6">Contact</h2>
+  <form class="space-y-6">
+    <div>
+      <label for="name" class="block mb-2 font-medium">Name</label>
+      <input type="text" id="name" placeholder="Your Name" class="w-full border border-[var(--secondary-color)] rounded-md px-4 py-2">
+    </div>
+    <div>
+      <label for="email" class="block mb-2 font-medium">Email</label>
+      <input type="email" id="email" placeholder="you@example.com" class="w-full border border-[var(--secondary-color)] rounded-md px-4 py-2">
+    </div>
+    <div>
+      <label for="message" class="block mb-2 font-medium">Message</label>
+      <textarea id="message" rows="6" placeholder="Your message" class="w-full border border-[var(--secondary-color)] rounded-md px-4 py-2"></textarea>
+    </div>
+    <button type="submit" class="bg-[var(--primary-color)] text-white px-6 py-3 rounded-md font-bold hover:bg-gray-700 transition-colors">Send Message</button>
+  </form>
+</section>
+
+<!-- Back to Top Button -->
+<button id="backToTop" class="fixed bottom-6 right-6 bg-[var(--primary-color)] text-white px-4 py-3 rounded-full shadow-lg hover:bg-gray-700 transition-colors">↑ Top</button>
+
+<script>
+// Back to Top Button
+const backToTop = document.getElementById('backToTop');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 300) {
+    backToTop.style.display = 'block';
+  } else {
+    backToTop.style.display = 'none';
+  }
+});
+backToTop.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// Active Nav Link Highlight
+const sections = document.querySelectorAll('section');
+const navLinks = document.querySelectorAll('#navbar a');
+
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 80;
+    if (window.scrollY >= sectionTop) {
+      current = section.getAttribute('id');
+    }
+  });
+  navLinks.forEach(link => {
+    link.classList.remove('active');
+    if (link.getAttribute('href') === `#${current}`) {
+      link.classList.add('active');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
